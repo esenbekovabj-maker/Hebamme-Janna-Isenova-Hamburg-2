@@ -1,0 +1,6 @@
+{
+  "name": "Hebamme Janna Isenova Hamburg",
+  "description": "Hebammenpraxis in Hamburg & Geesthacht – Vorsorge, Wochenbettbetreuung, Stillberatung, Akupunktur und Geburtsvorbereitung auf Deutsch und Russisch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
